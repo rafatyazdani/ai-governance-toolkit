@@ -217,4 +217,4 @@
 
 ---
 
-*Template from [ai-governance-toolkit](https://github.com/YOUR_USERNAME/ai-governance-toolkit) | Apache 2.0*
+*Template from [ai-governance-toolkit](https://github.com/rafatyazdani/ai-governance-toolkit) | Apache 2.0*

@@ -74,7 +74,7 @@ AI systems must meet the organization's security standards. AI-specific threat v
 
 Before deploying any new AI system — or materially changing an existing one — the team must:
 
-1. Complete the [AI Use Case Intake Form](../templates/use-case-intake.md)
+1. Complete the [AI Use Case Intake Form](use-case-intake.md)
 2. Obtain approval from the AI risk owner
 3. Obtain privacy/legal review if personal data is involved
 4. Document the approved use case in the AI use case register
@@ -173,4 +173,4 @@ This policy is designed to support compliance with:
 
 ---
 
-*Template from [ai-governance-toolkit](https://github.com/YOUR_USERNAME/ai-governance-toolkit) | Apache 2.0*
+*Template from [ai-governance-toolkit](https://github.com/rafatyazdani/ai-governance-toolkit) | Apache 2.0*

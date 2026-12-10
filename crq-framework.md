@@ -27,7 +27,7 @@ Use cases      Risk tiers     ALE / ROSI     Control ROI    Board narrative
 **Goal:** Build a complete, living inventory of AI and cyber risk exposures.
 
 **For AI systems:**
-- Deploy the [AI Use Case Intake Form](../templates/use-case-intake.md)
+- Deploy the [AI Use Case Intake Form](use-case-intake.md)
 - Capture: system description, data types, affected populations, human oversight level, decision impact
 
 **For cyber risk:**
@@ -100,7 +100,7 @@ For Critical-tier risks, point estimates understate uncertainty. Monte Carlo sim
 - SLE: lognormal distribution (mean and standard deviation)
 - Iterations: 10,000+ for stable results
 
-**Tool:** Use `tools/risk_scorer.py` for simplified ALE. For full Monte Carlo, see the [OrionMaturity framework](https://github.com/YOUR_USERNAME/OrionMaturity) or use @PALISADE, Crystal Ball, or a Python `numpy`/`scipy` implementation.
+**Tool:** Use `risk_scorer.py` for simplified ALE. For full Monte Carlo, see [`cyber-risk-quantification`](https://github.com/rafatyazdani/cyber-risk-quantification) (FAIR loss model with triangular/lognormal distributions) or use @PALISADE, Crystal Ball, or a Python `numpy`/`scipy` implementation.
 
 ---
 
@@ -196,9 +196,9 @@ When walking into any board or audit committee meeting, know these five numbers 
 
 - [FAIR Institute](https://www.fairinstitute.org) — Open FAIR standard for risk quantification
 - [NIST AI RMF](../frameworks/NIST-AI-RMF.md) — Governance framework alignment
-- [AI Risk Register template](../templates/ai-risk-register.md) — Capture risks for quantification
-- [risk_scorer.py](../tools/risk_scorer.py) — Automate ALE estimation
+- [AI Risk Register template](ai-risk-register.md) — Capture risks for quantification
+- [risk_scorer.py](risk_scorer.py) — Automate ALE estimation
 
 ---
 
-*Part of [ai-governance-toolkit](https://github.com/YOUR_USERNAME/ai-governance-toolkit) | Apache 2.0*
+*Part of [ai-governance-toolkit](https://github.com/rafatyazdani/ai-governance-toolkit) | Apache 2.0*
